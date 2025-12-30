@@ -1,51 +1,159 @@
-# Welcome to your Expo app 👋
+# ☀️ React Native Weather App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A modern, elegant weather application built with React Native and Expo that provides real-time weather information for cities across Sri Lanka. Get current temperature, wind speed, sunrise/sunset times, and detailed weather conditions with beautiful emoji-based weather icons.
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+- 🌍 **Multi-City Support** - Browse weather data for 37+ cities across Sri Lanka
+- 🌡️ **Real-Time Weather Data** - Current temperature, wind speed, and weather conditions
+- 🌅 **Sunrise & Sunset Times** - Daily astronomical data
+- 🎨 **Intuitive UI** - Clean, modern interface with emoji weather icons
+- 📱 **Cross-Platform** - Works on iOS, Android, and Web
+- ⚡ **Fast & Responsive** - Optimized performance with React Native
+- 🌓 **Theme Support** - Light and dark mode compatibility
 
+## 🛠️ Technologies Used
+
+- **React Native** (0.81.5) - Mobile app framework
+- **Expo** (~54.0.30) - Development platform
+- **TypeScript** (~5.9.2) - Type-safe code
+- **Expo Router** (~6.0.21) - File-based navigation
+- **Axios** (^1.13.2) - HTTP client for API requests
+- **React Native Picker** (^2.11.4) - Native picker component
+- **Open-Meteo API** - Free weather data service
+
+## 📋 Prerequisites
+
+Before you begin, ensure you have the following installed:
+- [Node.js](https://nodejs.org/) (v16 or higher)
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+- [Expo CLI](https://docs.expo.dev/get-started/installation/)
+- [Expo Go](https://expo.dev/go) app on your mobile device (for testing)
+
+## 🚀 Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/ImalkaDilakshan99/React-Native-Weather-App.git
+   cd React-Native-Weather-App
+   ```
+
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. **Start the development server**
    ```bash
+   npm start
+   # or
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Run on your device**
+   - Scan the QR code with Expo Go (Android) or Camera app (iOS)
+   - Or press `a` for Android emulator
+   - Or press `i` for iOS simulator
+   - Or press `w` for web browser
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📱 Available Scripts
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+- `npm start` - Start the Expo development server
+- `npm run android` - Run on Android emulator/device
+- `npm run ios` - Run on iOS simulator/device
+- `npm run web` - Run in web browser
+- `npm run lint` - Run ESLint for code quality
 
-## Get a fresh project
+## 📂 Project Structure
 
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+weather-app/
+├── app/
+│   ├── _layout.tsx          # Root layout with navigation
+│   └── index.tsx            # Main weather screen
+├── components/
+│   └── ui/
+│       ├── CityPicker.tsx   # City selection dropdown
+│       └── WeatherDetails.tsx # Weather information display
+├── utils/
+│   ├── constants.ts         # City coordinates & weather codes
+│   └── types.ts             # TypeScript type definitions
+├── hooks/
+│   └── use-color-scheme.ts  # Theme detection hook
+├── assets/
+│   └── images/              # App icons and images
+├── app.json                 # Expo configuration
+├── package.json             # Dependencies
+└── tsconfig.json            # TypeScript configuration
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 🌐 API Reference
 
-## Learn more
+This app uses the [Open-Meteo API](https://open-meteo.com/) - a free, open-source weather API that requires no authentication.
 
-To learn more about developing your project with Expo, look at the following resources:
+**Endpoint Used:**
+```
+https://api.open-meteo.com/v1/forecast
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+**Parameters:**
+- `latitude` - Geographic coordinate
+- `longitude` - Geographic coordinate
+- `current_weather=true` - Include current weather data
+- `daily=sunrise,sunset` - Include daily astronomical data
+- `timezone=Asia/Colombo` - Local timezone
 
-## Join the community
+## 🏙️ Supported Cities
 
-Join our community of developers creating universal apps.
+The app includes weather data for major Sri Lankan cities including:
+- Colombo, Kandy, Jaffna, Galle, Trincomalee
+- Batticaloa, Anuradhapura, Nuwara Eliya, Negombo
+- Ratnapura, Matara, Polonnaruwa, Badulla
+- And 25+ more cities
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
-# React-Native-Weather-App
+## 🎨 Weather Conditions
+
+The app displays various weather conditions with emoji icons:
+- ☀️ Clear sky
+- 🌤️ Mainly clear
+- ⛅ Partly cloudy
+- ☁️ Overcast
+- 🌫️ Fog
+- 🌧️ Rain
+- ❄️ Snow
+- ⛈️ Thunderstorm
+
+## 🤝 Contributing
+
+Contributions are welcome! Here's how you can help:
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📝 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 👨‍💻 Author
+
+**Imalka Dilakshan**
+- GitHub: [@ImalkaDilakshan99](https://github.com/ImalkaDilakshan99)
+
+## 🙏 Acknowledgments
+
+- [Open-Meteo](https://open-meteo.com/) for providing free weather data
+- [Expo](https://expo.dev/) for the amazing development platform
+- [React Native](https://reactnative.dev/) community for excellent documentation
+
+## 📞 Support
+
+If you encounter any issues or have questions:
+- Open an [issue](https://github.com/ImalkaDilakshan99/React-Native-Weather-App/issues)
+- Star ⭐ this repository if you find it helpful!
+
+---
+
+**Made with ❤️ using React Native & Expo**
